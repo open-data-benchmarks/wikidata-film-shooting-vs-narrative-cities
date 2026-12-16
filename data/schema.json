@@ -1,0 +1,42 @@
+{
+  "repo": "wikidata-film-shooting-vs-narrative-cities",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "wikidata_film_shooting_vs_narrative_cities.parquet",
+      "rows": 38389,
+      "bytes": 312644,
+      "columns": [
+        {
+          "column": "film",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "shot",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "story",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "shotCountry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "place",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "typeEn",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}

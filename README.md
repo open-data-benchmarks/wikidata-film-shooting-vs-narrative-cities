@@ -1,3 +1,5 @@
+> **Upstream Provenance & License Notice**: Original author: **xiaoyangyyy (GitHub)**; original source: https://github.com/xiaoyangyyy/world-film-cities; original license: **No License Specified (All Rights Reserved / LICENSE=NONE)**. Processing by Open Data Benchmarks: converted source files into columnar ZSTD Parquet / UTF-8 CSV and added schema documentation. No ownership is claimed; the original upstream license governs all use and redistribution.
+
 # Wikidata Global Film Shooting vs. Narrative Cities Dataset
 
 > Films where real filming locations differ from narrative story cities extracted from Wikidata — ZSTD Parquet.
